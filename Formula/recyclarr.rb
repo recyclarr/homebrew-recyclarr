@@ -1,28 +1,28 @@
 class Recyclarr < Formula
   desc "CLI tool to sync TRaSH Guides to Sonarr/Radarr"
   homepage "https://github.com/recyclarr/recyclarr"
-  version "9.3.0"
+  version "9.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/recyclarr/recyclarr/releases/download/v#{version}/recyclarr-osx-arm64.tar.xz"
-      sha256 "a5e9ced9f3872445ae4148eafde79f2469ccd6e9d4461c153421406d64aa1105"
+      sha256 "b41b3014d194951e1c6d3075372824afbd33f2a740be9c13d3f6066b4819f46d"
     end
     on_intel do
       url "https://github.com/recyclarr/recyclarr/releases/download/v#{version}/recyclarr-osx-x64.tar.xz"
-      sha256 "2ce2d096ee49fb77d9001678d7c03ac8661b6ba5dc932fd9ca5dcc502ff5cba4"
+      sha256 "ab34b7bdfc3b4757b367fd8c529223115f2c531bf212e1e1adcd985a17d8b942"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/recyclarr/recyclarr/releases/download/v#{version}/recyclarr-linux-arm64.tar.xz"
-      sha256 "20aac936822e9c3b123d69bcc22e52c83b9feaf0ab2603c33f6eaac28ac58a71"
+      sha256 "77e99d4bf15fbbe09114176750a2ffd9a016ed4da9ea37d7f1c6ac60c4387e51"
     end
     on_intel do
       url "https://github.com/recyclarr/recyclarr/releases/download/v#{version}/recyclarr-linux-x64.tar.xz"
-      sha256 "438db6167bd37c1052c4899f18fc11e3c1a446e60491dbfc71dcb200def480f4"
+      sha256 "4ef56e7427132af2791485f8caaef7df60dc85c7c28eb0d56eb4b9992002a1b7"
     end
   end
 
